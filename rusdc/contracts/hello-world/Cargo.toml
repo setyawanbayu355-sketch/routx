@@ -1,0 +1,14 @@
+[package]
+name = "rusdc"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = "23.1.1"
+
+[dev-dependencies]
+soroban-sdk = { version = "23.1.1", features = ["testutils"] }
+
